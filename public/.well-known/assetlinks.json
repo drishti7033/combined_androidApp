@@ -1,8 +1,8 @@
-[{
+﻿[{
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": {
     "namespace": "android_app",
-    "package_name": "com.h2canteen.vendor",
-    "sha256_cert_fingerprints": ["DC:7D:0D:F9:3C:B3:D3:A6:F1:09:75:18:AE:20:A2:14:9C:0A:7C:7B:78:A9:52:05:9A:A9:F6:D3:BB:0D:60:28"]
+    "package_name": "app.vercel.combinedAndroidApp_q8i7.twa",
+    "sha256_cert_fingerprints": ["72:7C:23:6E:30:4D:48:E1:CF:52:0D:F3:78:28:C3:90:1F:B3:CD:97:67:A7:80:B0:75:81:EA:AB:C0:BC:DE:AB"]
   }
 }]
